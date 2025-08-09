@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie preview </title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Movie Gallery</h1>
+       
+        
+        <div class="search-container">
+            <input type="text" id="search" placeholder="Search movies...">
+            <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <div class="gallery-grid" id="gallery">
+            <!-- Movie posters will be added dynamically by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Modal Structure -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <div class="modal-poster-container">
+                <img class="modal-poster" id="modal-poster" src="" alt="Movie Poster">
+                <button class="nav-btn prev-btn" id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="nav-btn next-btn" id="next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="modal-info">
+                <h2 id="modal-title">Movie Title</h2>
+                <div class="tags" id="modal-tags"></div>
+                <p id="modal-synopsis">Movie synopsis goes here...</p>
+                <div class="modal-actions">
+                    <button class="trailer-btn" id="trailer-btn"><i class="fas fa-play"></i> Watch Trailer</button>
+                    <button class="favorite-btn" id="favorite-btn"><i class="far fa-heart"></i> Add to Watchlist </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
